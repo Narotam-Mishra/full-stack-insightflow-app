@@ -1,0 +1,3 @@
+SUPPORTED_LANGUAGES = {"en", "es", "fr", "de"}
+MIN_PROMPT_LENGTH = 5
+PAGE_SIZE = 10

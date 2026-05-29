@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Market Expansion Opportunity",
+    "content": "Analysis indicates strong demand growth in the target region with favorable regulatory conditions.",
+    "category": "Strategy",
+    "relevanceScore": 0.92
+  },
+  {
+    "title": "Customer Retention Risk",
+    "content": "Churn signals are elevated among mid-tier accounts; proactive outreach is recommended within 30 days.",
+    "category": "Customer Success",
+    "relevanceScore": 0.88
+  },
+  {
+    "title": "Operational Efficiency Gain",
+    "content": "Automating invoice reconciliation could reduce manual processing time by approximately 40%.",
+    "category": "Operations",
+    "relevanceScore": 0.85
+  },
+  {
+    "title": "Competitive Pricing Pressure",
+    "content": "Two primary competitors reduced pricing by 8-12%; margin impact should be modeled before Q3.",
+    "category": "Competitive Intelligence",
+    "relevanceScore": 0.81
+  },
+  {
+    "title": "Product Feature Gap",
+    "content": "Enterprise buyers frequently request SSO and audit logging; both are now top-ranked in win-loss reviews.",
+    "category": "Product",
+    "relevanceScore": 0.79
+  },
+  {
+    "title": "Supply Chain Resilience",
+    "content": "Diversifying suppliers across two additional regions would reduce single-point failure exposure.",
+    "category": "Operations",
+    "relevanceScore": 0.77
+  },
+  {
+    "title": "Revenue Forecast Uplift",
+    "content": "Pipeline conversion improved 6% quarter-over-quarter, supporting an upward revision to annual targets.",
+    "category": "Finance",
+    "relevanceScore": 0.76
+  },
+  {
+    "title": "Brand Sentiment Trend",
+    "content": "Positive social mentions increased 14% after the latest campaign, especially among 25-34 demographics.",
+    "category": "Marketing",
+    "relevanceScore": 0.74
+  },
+  {
+    "title": "Compliance Readiness",
+    "content": "Current controls satisfy baseline requirements, but data retention policy updates are needed by year end.",
+    "category": "Legal",
+    "relevanceScore": 0.73
+  },
+  {
+    "title": "Talent Acquisition Bottleneck",
+    "content": "Engineering hiring cycle time exceeds industry median by 18 days; interview panel capacity is the main constraint.",
+    "category": "HR",
+    "relevanceScore": 0.71
+  },
+  {
+    "title": "Cross-Sell Potential",
+    "content": "Accounts using two or more modules show 2.3x higher lifetime value; targeted bundles could accelerate adoption.",
+    "category": "Sales",
+    "relevanceScore": 0.7
+  },
+  {
+    "title": "Infrastructure Cost Optimization",
+    "content": "Rightsizing non-production workloads and reserved instances could save an estimated 22% monthly cloud spend.",
+    "category": "Engineering",
+    "relevanceScore": 0.69
+  },
+  {
+    "title": "Support Ticket Spike",
+    "content": "Integration-related tickets rose 31% post-release; documentation and onboarding flow updates are prioritized.",
+    "category": "Support",
+    "relevanceScore": 0.68
+  },
+  {
+    "title": "Partner Channel Growth",
+    "content": "Referral partners contributed 19% of new logos this quarter, indicating scalable indirect sales motion.",
+    "category": "Partnerships",
+    "relevanceScore": 0.67
+  },
+  {
+    "title": "Data Quality Improvement",
+    "content": "Duplicate account records decreased 27% after enrichment rules; remaining gaps are concentrated in APAC records.",
+    "category": "Data",
+    "relevanceScore": 0.66
+  },
+  {
+    "title": "Security Posture Enhancement",
+    "content": "MFA adoption reached 94% for admin users; remaining exceptions should be closed before external audit.",
+    "category": "Security",
+    "relevanceScore": 0.65
+  },
+  {
+    "title": "User Engagement Pattern",
+    "content": "Weekly active users peak on Tuesday and Wednesday; feature announcements perform best when timed accordingly.",
+    "category": "Product Analytics",
+    "relevanceScore": 0.64
+  },
+  {
+    "title": "Inventory Forecast Variance",
+    "content": "Actual demand exceeded forecast by 11% in two SKUs; safety stock thresholds should be recalibrated.",
+    "category": "Supply Chain",
+    "relevanceScore": 0.63
+  },
+  {
+    "title": "Training Program Impact",
+    "content": "Teams completing onboarding certification resolve tickets 19% faster than peers without certification.",
+    "category": "Enablement",
+    "relevanceScore": 0.62
+  },
+  {
+    "title": "Sustainability Initiative ROI",
+    "content": "Packaging redesign reduced material waste by 16% while maintaining unit economics within target margins.",
+    "category": "Sustainability",
+    "relevanceScore": 0.61
+  },
+  {
+    "title": "Mobile Experience Gap",
+    "content": "Session drop-off on mobile checkout is 2.1x desktop; simplifying form fields is the highest-impact fix.",
+    "category": "UX",
+    "relevanceScore": 0.6
+  },
+  {
+    "title": "Regional Demand Shift",
+    "content": "LATAM inquiries grew 24% while EMEA remained flat; localized campaigns may improve conversion.",
+    "category": "Regional Insights",
+    "relevanceScore": 0.59
+  },
+  {
+    "title": "API Reliability Trend",
+    "content": "P95 latency improved after cache tuning, but error rates still spike during batch ingestion windows.",
+    "category": "Platform",
+    "relevanceScore": 0.58
+  },
+  {
+    "title": "Customer Feedback Theme",
+    "content": "Top requested enhancement is customizable dashboards; mentions increased in 63% of recent NPS verbatims.",
+    "category": "Voice of Customer",
+    "relevanceScore": 0.57
+  },
+  {
+    "title": "Budget Allocation Insight",
+    "content": "Marketing spend efficiency is highest in retargeting channels; reallocation from broad display may improve CAC.",
+    "category": "Finance",
+    "relevanceScore": 0.56
+  }
+]
