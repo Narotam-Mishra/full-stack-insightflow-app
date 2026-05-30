@@ -6,10 +6,7 @@ export const promptSchema = yup.object({
     .trim()
     .required('Prompt is required')
     .min(1, 'Prompt cannot be empty'),
-  targetLanguage: yup
-    .string()
-    .oneOf(['en', 'es', 'fr', 'de'], 'Select a supported language')
-    .required('Target language is required'),
+  targetLanguage: yup.string().required('Target language is required'),
 });
 
 export async function validatePromptForm(values) {

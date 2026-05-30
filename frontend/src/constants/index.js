@@ -7,6 +7,12 @@ export const SUPPORTED_LANGUAGES = [
   { value: 'de', label: 'German (de)' },
 ];
 
+/** Shown in the dropdown to exercise backend INVALID_LANGUAGE handling. */
+export const UNSUPPORTED_LANGUAGES = [
+  { value: 'ja', label: 'Japanese (ja)' },
+  { value: 'hi', label: 'Hindi (hi)' },
+];
+
 export const SORT_OPTIONS = {
   TITLE_ASC: 'title-asc',
   TITLE_DESC: 'title-desc',

@@ -1,7 +1,7 @@
 import { memo, useCallback, useEffect, useState } from 'react';
 import { useDispatch } from 'react-redux';
 import { useSubmitPromptMutation } from '../../api/insightsApi';
-import { SUPPORTED_LANGUAGES } from '../../constants';
+import { SUPPORTED_LANGUAGES, UNSUPPORTED_LANGUAGES } from '../../constants';
 import {
   setApiError,
   setClarificationResponse,
@@ -97,11 +97,20 @@ function PromptFormComponent() {
       <label className="field">
         <span>Target Language</span>
         <select value={formValues.targetLanguage} onChange={handleChange('targetLanguage')}>
-          {SUPPORTED_LANGUAGES.map((language) => (
-            <option key={language.value} value={language.value}>
-              {language.label}
-            </option>
-          ))}
+          <optgroup label="Supported">
+            {SUPPORTED_LANGUAGES.map((language) => (
+              <option key={language.value} value={language.value}>
+                {language.label}
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label="Unsupported (API error demo)">
+            {UNSUPPORTED_LANGUAGES.map((language) => (
+              <option key={language.value} value={language.value}>
+                {language.label}
+              </option>
+            ))}
+          </optgroup>
         </select>
         {fieldErrors.targetLanguage && (
           <small className="field-error">{fieldErrors.targetLanguage}</small>
